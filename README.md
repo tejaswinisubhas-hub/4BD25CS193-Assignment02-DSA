@@ -1,9 +1,13 @@
 Data Structures and Applications Assignment
 
 Student Details
+
 Name: TEJASWINI SP
+
 USN: 4BD25CS193
+
 Department: Computer Science and Engineering
+
 Subject: Data Structures and Applications
 
 Assignment Programs:
